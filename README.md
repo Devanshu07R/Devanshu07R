@@ -74,7 +74,7 @@
 
 ### 🚀 My Highlights & Achievements
 
-- 🥇 **Winner** – Internal Smart India Hackathon 2024  
+- 🥇 **Winner** – Internal Smart India Hackathon 2024, 2025, 2026 
 - 🚀 **Top 30** – Hack the Space 2024  
 - 🎓 **Campus Ambassador** – Cognizance IIT Roorkee  
 - 💻 **Workshops** – GenAI 101, Postman API Student Series  
